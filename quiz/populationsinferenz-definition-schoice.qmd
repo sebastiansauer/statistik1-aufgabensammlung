@@ -3,7 +3,7 @@ title: "populationsinferenz-definition-schoice"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/populationsinferenz-definition-schoice/populationsinferenz-definition-schoice.Rmd | stand: 89d617d7c183495af0a3463d527bcb97-6417a11b1537 -->
+<!-- quelle: exrs/posts/populationsinferenz-definition-schoice/populationsinferenz-definition-schoice.rmd | stand: ddd4c3bcb74e883848a83600a38e4ca4-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "89d617d7c183495af0a3463d527bcb97-6417a11b1537"
-quiz(file.path(root, "exrs/posts/populationsinferenz-definition-schoice/populationsinferenz-definition-schoice.Rmd"), seed = 75951)
+#| cache.extra: "ddd4c3bcb74e883848a83600a38e4ca4-6417a11b1537"
+quiz(file.path(root, "exrs/posts/populationsinferenz-definition-schoice/populationsinferenz-definition-schoice.rmd"), seed = 75951)
 ```

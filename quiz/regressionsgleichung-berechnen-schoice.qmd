@@ -3,7 +3,7 @@ title: "regressionsgleichung-berechnen-schoice"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/regressionsgleichung-berechnen-schoice/regressionsgleichung-berechnen-schoice.Rmd | stand: f1b1034c9689c51a0a20ef822e693f9f-6417a11b1537 -->
+<!-- quelle: exrs/posts/regressionsgleichung-berechnen-schoice/regressionsgleichung-berechnen-schoice.rmd | stand: 6c2d3a9e438eb329e8e516972d506405-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "f1b1034c9689c51a0a20ef822e693f9f-6417a11b1537"
-quiz(file.path(root, "exrs/posts/regressionsgleichung-berechnen-schoice/regressionsgleichung-berechnen-schoice.Rmd"), seed = 74942)
+#| cache.extra: "6c2d3a9e438eb329e8e516972d506405-6417a11b1537"
+quiz(file.path(root, "exrs/posts/regressionsgleichung-berechnen-schoice/regressionsgleichung-berechnen-schoice.rmd"), seed = 74942)
 ```

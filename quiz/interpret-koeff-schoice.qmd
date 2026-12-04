@@ -3,7 +3,7 @@ title: "interpret-koeff-schoice"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/interpret-koeff-schoice/interpret-koeff-schoice.Rmd | stand: a4f7add4b6d9ee4e933c661d9488805b-6417a11b1537 -->
+<!-- quelle: exrs/posts/interpret-koeff-schoice/interpret-koeff-schoice.rmd | stand: a4f7add4b6d9ee4e933c661d9488805b-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -16,5 +16,5 @@ source(file.path(root, "specifics", "quiz.R"))
 #| echo: false
 #| results: asis
 #| cache.extra: "a4f7add4b6d9ee4e933c661d9488805b-6417a11b1537"
-quiz(file.path(root, "exrs/posts/interpret-koeff-schoice/interpret-koeff-schoice.Rmd"), seed = 27558)
+quiz(file.path(root, "exrs/posts/interpret-koeff-schoice/interpret-koeff-schoice.rmd"), seed = 27558)
 ```

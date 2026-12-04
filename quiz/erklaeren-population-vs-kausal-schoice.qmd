@@ -3,7 +3,7 @@ title: "erklaeren-population-vs-kausal-schoice"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/erklaeren-population-vs-kausal-schoice/erklaeren-population-vs-kausal-schoice.Rmd | stand: e75c2997b5a14532a420f21739624858-6417a11b1537 -->
+<!-- quelle: exrs/posts/erklaeren-population-vs-kausal-schoice/erklaeren-population-vs-kausal-schoice.rmd | stand: ba0d9f8928d96a36cc5c638f5d24a11c-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "e75c2997b5a14532a420f21739624858-6417a11b1537"
-quiz(file.path(root, "exrs/posts/erklaeren-population-vs-kausal-schoice/erklaeren-population-vs-kausal-schoice.Rmd"), seed = 74159)
+#| cache.extra: "ba0d9f8928d96a36cc5c638f5d24a11c-6417a11b1537"
+quiz(file.path(root, "exrs/posts/erklaeren-population-vs-kausal-schoice/erklaeren-population-vs-kausal-schoice.rmd"), seed = 74159)
 ```

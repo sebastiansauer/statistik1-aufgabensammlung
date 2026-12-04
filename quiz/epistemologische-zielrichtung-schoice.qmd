@@ -3,7 +3,7 @@ title: "epistemologische-zielrichtung-schoice"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/epistemologische-zielrichtung-schoice/epistemologische-zielrichtung-schoice.Rmd | stand: 04410fdd85741da67083087f1e1ecdd3-6417a11b1537 -->
+<!-- quelle: exrs/posts/epistemologische-zielrichtung-schoice/epistemologische-zielrichtung-schoice.rmd | stand: 8ba210537d65c0294882d321136ab9cb-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "04410fdd85741da67083087f1e1ecdd3-6417a11b1537"
-quiz(file.path(root, "exrs/posts/epistemologische-zielrichtung-schoice/epistemologische-zielrichtung-schoice.Rmd"), seed = 72119)
+#| cache.extra: "8ba210537d65c0294882d321136ab9cb-6417a11b1537"
+quiz(file.path(root, "exrs/posts/epistemologische-zielrichtung-schoice/epistemologische-zielrichtung-schoice.rmd"), seed = 72119)
 ```

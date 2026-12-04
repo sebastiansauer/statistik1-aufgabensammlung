@@ -3,7 +3,7 @@ title: "vorhersage-interaktion-berechnen-schoice"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/vorhersage-interaktion-berechnen-schoice/vorhersage-interaktion-berechnen-schoice.Rmd | stand: 883cafd0c1c3065df5611c148469dd2d-6417a11b1537 -->
+<!-- quelle: exrs/posts/vorhersage-interaktion-berechnen-schoice/vorhersage-interaktion-berechnen-schoice.rmd | stand: 0d2ee613ffb0ecab204582ab49c72c63-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "883cafd0c1c3065df5611c148469dd2d-6417a11b1537"
-quiz(file.path(root, "exrs/posts/vorhersage-interaktion-berechnen-schoice/vorhersage-interaktion-berechnen-schoice.Rmd"), seed = 82527)
+#| cache.extra: "0d2ee613ffb0ecab204582ab49c72c63-6417a11b1537"
+quiz(file.path(root, "exrs/posts/vorhersage-interaktion-berechnen-schoice/vorhersage-interaktion-berechnen-schoice.rmd"), seed = 82527)
 ```
