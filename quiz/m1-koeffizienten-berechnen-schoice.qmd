@@ -3,7 +3,7 @@ title: "m1-koeffizienten-berechnen-schoice"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/m1-koeffizienten-berechnen-schoice/m1-koeffizienten-berechnen-schoice.Rmd | stand: efadf0f0312848a242f79eecd8aca510-6417a11b1537 -->
+<!-- quelle: exrs/posts/m1-koeffizienten-berechnen-schoice/m1-koeffizienten-berechnen-schoice.rmd | stand: 45c4b00e80525bd6daaa38dbb9d2bf75-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "efadf0f0312848a242f79eecd8aca510-6417a11b1537"
-quiz(file.path(root, "exrs/posts/m1-koeffizienten-berechnen-schoice/m1-koeffizienten-berechnen-schoice.Rmd"), seed = 59694)
+#| cache.extra: "45c4b00e80525bd6daaa38dbb9d2bf75-6417a11b1537"
+quiz(file.path(root, "exrs/posts/m1-koeffizienten-berechnen-schoice/m1-koeffizienten-berechnen-schoice.rmd"), seed = 59694)
 ```

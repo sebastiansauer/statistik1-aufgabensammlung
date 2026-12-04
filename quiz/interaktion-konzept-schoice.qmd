@@ -3,7 +3,7 @@ title: "interaktion-konzept-schoice"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/interaktion-konzept-schoice/interaktion-konzept-schoice.Rmd | stand: 5f79e394766569f44793ddccc3c0b784-6417a11b1537 -->
+<!-- quelle: exrs/posts/interaktion-konzept-schoice/interaktion-konzept-schoice.rmd | stand: b4398e54f351092a9eab5a91a1074c6c-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "5f79e394766569f44793ddccc3c0b784-6417a11b1537"
-quiz(file.path(root, "exrs/posts/interaktion-konzept-schoice/interaktion-konzept-schoice.Rmd"), seed = 38670)
+#| cache.extra: "b4398e54f351092a9eab5a91a1074c6c-6417a11b1537"
+quiz(file.path(root, "exrs/posts/interaktion-konzept-schoice/interaktion-konzept-schoice.rmd"), seed = 38670)
 ```

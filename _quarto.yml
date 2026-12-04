@@ -482,7 +482,7 @@ book:
         - quiz/fofrage-regrformel.qmd
         - quiz/fofrage-regrformel-schoice.qmd
         - quiz/fofrage-regrformel2.qmd
-#        - exrs/posts/fofrage-regrformel2-schoice/fofrage-regrformel2-schoice.Rmd
+#        - exrs/posts/fofrage-regrformel2-schoice/fofrage-regrformel2-schoice.rmd
         - exrs/posts/gruppenvergleich-regression/index.qmd
         - quiz/gruppenvergleich-regression-schoice.qmd
         - quiz/ims-kap-04-01.qmd

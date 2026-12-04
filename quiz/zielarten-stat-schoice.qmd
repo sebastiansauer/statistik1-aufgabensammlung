@@ -3,7 +3,7 @@ title: "zielarten-stat-schoice"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/zielarten-stat-schoice/zielarten-stat-schoice.Rmd | stand: 0b6c8454b706f87429e50d723a73fda4-6417a11b1537 -->
+<!-- quelle: exrs/posts/zielarten-stat-schoice/zielarten-stat-schoice.rmd | stand: c3523039f4db38b544b39ecf8ecc7573-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "0b6c8454b706f87429e50d723a73fda4-6417a11b1537"
-quiz(file.path(root, "exrs/posts/zielarten-stat-schoice/zielarten-stat-schoice.Rmd"), seed = 25418)
+#| cache.extra: "c3523039f4db38b544b39ecf8ecc7573-6417a11b1537"
+quiz(file.path(root, "exrs/posts/zielarten-stat-schoice/zielarten-stat-schoice.rmd"), seed = 25418)
 ```

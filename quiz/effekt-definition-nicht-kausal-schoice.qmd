@@ -3,7 +3,7 @@ title: "effekt-definition-nicht-kausal-schoice"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/effekt-definition-nicht-kausal-schoice/effekt-definition-nicht-kausal-schoice.Rmd | stand: c433b9feb98c62f93e71508d9e578170-6417a11b1537 -->
+<!-- quelle: exrs/posts/effekt-definition-nicht-kausal-schoice/effekt-definition-nicht-kausal-schoice.rmd | stand: b317f9d1849ca09d0f6817317ce717bd-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "c433b9feb98c62f93e71508d9e578170-6417a11b1537"
-quiz(file.path(root, "exrs/posts/effekt-definition-nicht-kausal-schoice/effekt-definition-nicht-kausal-schoice.Rmd"), seed = 73763)
+#| cache.extra: "b317f9d1849ca09d0f6817317ce717bd-6417a11b1537"
+quiz(file.path(root, "exrs/posts/effekt-definition-nicht-kausal-schoice/effekt-definition-nicht-kausal-schoice.rmd"), seed = 73763)
 ```

@@ -3,7 +3,7 @@ title: "multiple-regr-kontrolle-schoice"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/multiple-regr-kontrolle-schoice/multiple-regr-kontrolle-schoice.Rmd | stand: b840c881d19797698d2ed897dfb1112d-6417a11b1537 -->
+<!-- quelle: exrs/posts/multiple-regr-kontrolle-schoice/multiple-regr-kontrolle-schoice.rmd | stand: c51cf39f4301d8b30a500bd3d0b24c8d-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "b840c881d19797698d2ed897dfb1112d-6417a11b1537"
-quiz(file.path(root, "exrs/posts/multiple-regr-kontrolle-schoice/multiple-regr-kontrolle-schoice.Rmd"), seed = 50179)
+#| cache.extra: "c51cf39f4301d8b30a500bd3d0b24c8d-6417a11b1537"
+quiz(file.path(root, "exrs/posts/multiple-regr-kontrolle-schoice/multiple-regr-kontrolle-schoice.rmd"), seed = 50179)
 ```

@@ -3,7 +3,7 @@ title: "gruppenvergleich-regression-schoice"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/gruppenvergleich-regression-schoice/gruppenvergleich-regression-schoice.Rmd | stand: 24fe9498411b8e765232626204007a92-6417a11b1537 -->
+<!-- quelle: exrs/posts/gruppenvergleich-regression-schoice/gruppenvergleich-regression-schoice.rmd | stand: 24fe9498411b8e765232626204007a92-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -16,5 +16,5 @@ source(file.path(root, "specifics", "quiz.R"))
 #| echo: false
 #| results: asis
 #| cache.extra: "24fe9498411b8e765232626204007a92-6417a11b1537"
-quiz(file.path(root, "exrs/posts/gruppenvergleich-regression-schoice/gruppenvergleich-regression-schoice.Rmd"), seed = 64425)
+quiz(file.path(root, "exrs/posts/gruppenvergleich-regression-schoice/gruppenvergleich-regression-schoice.rmd"), seed = 64425)
 ```

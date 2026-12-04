@@ -3,7 +3,7 @@ title: "def-statistik01-schoice"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/def-statistik01-schoice/def-statistik01-schoice.Rmd | stand: 0e0c77035779818fae11d0a296c8043f-6417a11b1537 -->
+<!-- quelle: exrs/posts/def-statistik01-schoice/def-statistik01-schoice.rmd | stand: 0e0c77035779818fae11d0a296c8043f-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -16,5 +16,5 @@ source(file.path(root, "specifics", "quiz.R"))
 #| echo: false
 #| results: asis
 #| cache.extra: "0e0c77035779818fae11d0a296c8043f-6417a11b1537"
-quiz(file.path(root, "exrs/posts/def-statistik01-schoice/def-statistik01-schoice.Rmd"), seed = 26454)
+quiz(file.path(root, "exrs/posts/def-statistik01-schoice/def-statistik01-schoice.rmd"), seed = 26454)
 ```
