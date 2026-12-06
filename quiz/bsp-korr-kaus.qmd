@@ -3,7 +3,7 @@ title: "bsp-korr-kaus"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/bsp-korr-kaus/bsp-korr-kaus.rmd | stand: 8b653fe1081892995a8c7d07b3330237-6417a11b1537 -->
+<!-- quelle: exrs/posts/bsp-korr-kaus/bsp-korr-kaus.rmd | stand: 21e9056c4b7773af71392f067a249b73-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "8b653fe1081892995a8c7d07b3330237-6417a11b1537"
+#| cache.extra: "21e9056c4b7773af71392f067a249b73-6417a11b1537"
 quiz(file.path(root, "exrs/posts/bsp-korr-kaus/bsp-korr-kaus.rmd"), seed = 9196)
 ```

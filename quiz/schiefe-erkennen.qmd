@@ -3,7 +3,7 @@ title: "Schiefe-erkennen"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/schiefe-erkennen/schiefe-erkennen.rmd | stand: 5f0099f93a1c7aa65854bab895db2f81-6417a11b1537 -->
+<!-- quelle: exrs/posts/schiefe-erkennen/schiefe-erkennen.rmd | stand: 3a547921b302ce84c3f60332175d747c-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "5f0099f93a1c7aa65854bab895db2f81-6417a11b1537"
+#| cache.extra: "3a547921b302ce84c3f60332175d747c-6417a11b1537"
 quiz(file.path(root, "exrs/posts/schiefe-erkennen/schiefe-erkennen.rmd"), seed = 13912)
 ```

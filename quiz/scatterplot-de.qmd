@@ -3,7 +3,7 @@ title: "scatterplot-de"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/scatterplot-de/scatterplot-de.rmd | stand: fe56bc9dd252ceafd235411f34dc3197-6417a11b1537 -->
+<!-- quelle: exrs/posts/scatterplot-de/scatterplot-de.rmd | stand: 526c015ca7d06a60bd05e8d5f1a0e847-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "fe56bc9dd252ceafd235411f34dc3197-6417a11b1537"
+#| cache.extra: "526c015ca7d06a60bd05e8d5f1a0e847-6417a11b1537"
 quiz(file.path(root, "exrs/posts/scatterplot-de/scatterplot-de.rmd"), seed = 10560)
 ```

@@ -3,7 +3,7 @@ title: "Streudiagramm"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/streudiagramm/streudiagramm.rmd | stand: 1f932773ff3927bffc095ca143d252ba-6417a11b1537 -->
+<!-- quelle: exrs/posts/streudiagramm/streudiagramm.rmd | stand: 88a0f3402e6641f8b156c8d146605a87-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "1f932773ff3927bffc095ca143d252ba-6417a11b1537"
+#| cache.extra: "88a0f3402e6641f8b156c8d146605a87-6417a11b1537"
 quiz(file.path(root, "exrs/posts/streudiagramm/streudiagramm.rmd"), seed = 9648)
 ```

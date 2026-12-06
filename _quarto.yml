@@ -73,7 +73,6 @@ book:
         - quiz/aufgaben_statistik.qmd
         - quiz/av-uv.de.qmd
         - quiz/beobachtungseinheit.qmd
-        - quiz/datenstrukturgrad.qmd
         - quiz/def-statistik01-schoice.qmd
         - quiz/effekt-definition-nicht-kausal-schoice.qmd
         - quiz/epistemologische-zielrichtung-schoice.qmd
@@ -260,7 +259,7 @@ book:
         - quiz/torten_kritik.qmd
         - quiz/schein_korr.qmd
         - quiz/balken_normierung.qmd
-        - quiz/boxplot_schiefe.qmd
+        - quiz/boxplot-schiefe.qmd
         - quiz/scatter_ellipse.qmd
         - quiz/normal_rechnen.qmd
         - quiz/plot_wahl.qmd

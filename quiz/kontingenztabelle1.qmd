@@ -3,7 +3,7 @@ title: "kontingenztabelle1"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/kontingenztabelle1/kontingenztabelle1.rmd | stand: dc6d472605349cafe4abada6aa0c0c8d-6417a11b1537 -->
+<!-- quelle: exrs/posts/kontingenztabelle1/kontingenztabelle1.rmd | stand: 901ea9c8312f38243575397d87722e84-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "dc6d472605349cafe4abada6aa0c0c8d-6417a11b1537"
+#| cache.extra: "901ea9c8312f38243575397d87722e84-6417a11b1537"
 quiz(file.path(root, "exrs/posts/kontingenztabelle1/kontingenztabelle1.rmd"), seed = 17122)
 ```

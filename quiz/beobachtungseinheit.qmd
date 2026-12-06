@@ -3,7 +3,7 @@ title: "beobachtungseinheit"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/beobachtungseinheit/beobachtungseinheit.rmd | stand: c95848613e989a9532151b0e709b4b43-6417a11b1537 -->
+<!-- quelle: exrs/posts/beobachtungseinheit/beobachtungseinheit.rmd | stand: de1776d5c9dfdedf62a759c32f961219-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "c95848613e989a9532151b0e709b4b43-6417a11b1537"
+#| cache.extra: "de1776d5c9dfdedf62a759c32f961219-6417a11b1537"
 quiz(file.path(root, "exrs/posts/beobachtungseinheit/beobachtungseinheit.rmd"), seed = 20334)
 ```

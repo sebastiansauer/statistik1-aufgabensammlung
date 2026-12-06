@@ -3,7 +3,7 @@ title: "bosplot_schiefe"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/boxplot_schiefe/boxplot_schiefe.rmd | stand: da3d90e3c0335286a8a41f73e62b24b1-6417a11b1537 -->
+<!-- quelle: exrs/posts/boxplot-schiefe/boxplot-schiefe.rmd | stand: 96c43cae05447f3bf00c5240db904111-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "da3d90e3c0335286a8a41f73e62b24b1-6417a11b1537"
-quiz(file.path(root, "exrs/posts/boxplot_schiefe/boxplot_schiefe.rmd"), seed = 12591)
+#| cache.extra: "96c43cae05447f3bf00c5240db904111-6417a11b1537"
+quiz(file.path(root, "exrs/posts/boxplot-schiefe/boxplot-schiefe.rmd"), seed = 12191)
 ```

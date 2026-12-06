@@ -3,7 +3,7 @@ title: "expgruppe-vs-kontrollgruppe"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/expgruppe-vs-kontrollgruppe/expgruppe-vs-kontrollgruppe.rmd | stand: dfe9f1a44c153337e3bcd4c8da856667-6417a11b1537 -->
+<!-- quelle: exrs/posts/expgruppe-vs-kontrollgruppe/expgruppe-vs-kontrollgruppe.rmd | stand: b2120f4ba46ea56204968153caa06b47-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "dfe9f1a44c153337e3bcd4c8da856667-6417a11b1537"
+#| cache.extra: "b2120f4ba46ea56204968153caa06b47-6417a11b1537"
 quiz(file.path(root, "exrs/posts/expgruppe-vs-kontrollgruppe/expgruppe-vs-kontrollgruppe.rmd"), seed = 40282)
 ```

@@ -3,7 +3,7 @@ title: "zwert1"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/zwert1/zwert1.rmd | stand: a27b1c4a23dc117763cc5b7384814e99-6417a11b1537 -->
+<!-- quelle: exrs/posts/zwert1/zwert1.rmd | stand: 09f7ba21c8691b142b07bbbdade65679-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "a27b1c4a23dc117763cc5b7384814e99-6417a11b1537"
+#| cache.extra: "09f7ba21c8691b142b07bbbdade65679-6417a11b1537"
 quiz(file.path(root, "exrs/posts/zwert1/zwert1.rmd"), seed = 1993)
 ```

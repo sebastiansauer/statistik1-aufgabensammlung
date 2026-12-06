@@ -3,7 +3,7 @@ title: "Linearitaet1a"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/linearitaet1a/linearitaet1a.rmd | stand: eb089874a35dfacfc6aaa8e573674ba3-6417a11b1537 -->
+<!-- quelle: exrs/posts/linearitaet1a/linearitaet1a.rmd | stand: 9e1f55f7bfacb356165d1d8f222a6b64-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "eb089874a35dfacfc6aaa8e573674ba3-6417a11b1537"
+#| cache.extra: "9e1f55f7bfacb356165d1d8f222a6b64-6417a11b1537"
 quiz(file.path(root, "exrs/posts/linearitaet1a/linearitaet1a.rmd"), seed = 8892)
 ```

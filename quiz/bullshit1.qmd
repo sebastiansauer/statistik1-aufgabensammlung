@@ -3,7 +3,7 @@ title: "bullshit1"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/bullshit1/bullshit1.rmd | stand: 7c387109eb9b5e26e91bd17cab652a31-6417a11b1537 -->
+<!-- quelle: exrs/posts/bullshit1/bullshit1.rmd | stand: 1891b70c4adfa479aa7470ff91dbe5dc-6417a11b1537 -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "7c387109eb9b5e26e91bd17cab652a31-6417a11b1537"
+#| cache.extra: "1891b70c4adfa479aa7470ff91dbe5dc-6417a11b1537"
 quiz(file.path(root, "exrs/posts/bullshit1/bullshit1.rmd"), seed = 4391)
 ```
