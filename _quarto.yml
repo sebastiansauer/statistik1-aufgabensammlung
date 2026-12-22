@@ -93,6 +93,7 @@ book:
         - quiz/samples-nyc2.qmd
         - quiz/skalenniveau1.qmd
         - quiz/skalenniveau2.qmd
+        - quiz/skalenniveau-celsius-argument.qmd
         - quiz/stichprobenmethoden.qmd
 #        - exrs/posts/stipro-beschreiben/stipro-beschreiben.rmd
         - quiz/szenario-charakterisieren1.qmd
@@ -106,6 +107,8 @@ book:
         - quiz/zielart-beschreiben-definition-schoice.qmd
         - quiz/zielart-vorhersagen-punkt-bereich-schoice.qmd
         - quiz/zielarten-stat-schoice.qmd
+        - quiz/ziele-erklaeren-argument.qmd
+        - quiz/file-drawer-argument.qmd
 
     - part: R
       chapters:

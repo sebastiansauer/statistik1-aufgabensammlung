@@ -1,0 +1,20 @@
+---
+title: "File-Drawer-Problem: Gegenargument"
+---
+
+<!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
+<!-- quelle: exrs/posts/file-drawer-argument/file-drawer-argument.rmd | stand: aa4840e3b79f2ced910ed9e84d7b08a9-6417a11b1537 -->
+
+```{r}
+#| include: false
+#| cache: false
+root <- Sys.getenv("QUARTO_PROJECT_DIR", unset = normalizePath(".."))
+source(file.path(root, "specifics", "quiz.R"))
+```
+
+```{r}
+#| echo: false
+#| results: asis
+#| cache.extra: "aa4840e3b79f2ced910ed9e84d7b08a9-6417a11b1537"
+quiz(file.path(root, "exrs/posts/file-drawer-argument/file-drawer-argument.rmd"), seed = 21669)
+```
