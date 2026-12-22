@@ -3,7 +3,7 @@ title: "cohens_d_berechnen"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/cohens_d_berechnen/cohens_d_berechnen.rmd | stand: 67318cebfe70307b446a7e6e0d3a67ec-6417a11b1537 -->
+<!-- quelle: exrs/posts/cohens_d_berechnen/cohens_d_berechnen.rmd | stand: 67318cebfe70307b446a7e6e0d3a67ec-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "67318cebfe70307b446a7e6e0d3a67ec-6417a11b1537"
+#| cache.extra: "67318cebfe70307b446a7e6e0d3a67ec-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/cohens_d_berechnen/cohens_d_berechnen.rmd"), seed = 17772)
 ```

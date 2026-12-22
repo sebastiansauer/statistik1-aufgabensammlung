@@ -3,7 +3,7 @@ title: "joins"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/joins/joins.rmd | stand: 4610e55595a33afcea8838ad01b76771-6417a11b1537 -->
+<!-- quelle: exrs/posts/joins/joins.rmd | stand: 4610e55595a33afcea8838ad01b76771-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "4610e55595a33afcea8838ad01b76771-6417a11b1537"
+#| cache.extra: "4610e55595a33afcea8838ad01b76771-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/joins/joins.rmd"), seed = 1658)
 ```

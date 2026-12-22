@@ -3,7 +3,7 @@ title: "Kausale-Verben"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/kausale-verben/kausale-verben.rmd | stand: 41f0ddcc72fe43b44b6c639c371ecc4c-6417a11b1537 -->
+<!-- quelle: exrs/posts/kausale-verben/kausale-verben.rmd | stand: 41f0ddcc72fe43b44b6c639c371ecc4c-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "41f0ddcc72fe43b44b6c639c371ecc4c-6417a11b1537"
+#| cache.extra: "41f0ddcc72fe43b44b6c639c371ecc4c-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/kausale-verben/kausale-verben.rmd"), seed = 10667)
 ```

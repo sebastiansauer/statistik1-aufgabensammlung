@@ -3,7 +3,7 @@ title: "funs-is-binary"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/funs-is-binary/funs-is-binary.rmd | stand: 0e1749ae30b99fdc4ba2e7d9757ef95d-6417a11b1537 -->
+<!-- quelle: exrs/posts/funs-is-binary/funs-is-binary.rmd | stand: 0e1749ae30b99fdc4ba2e7d9757ef95d-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "0e1749ae30b99fdc4ba2e7d9757ef95d-6417a11b1537"
+#| cache.extra: "0e1749ae30b99fdc4ba2e7d9757ef95d-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/funs-is-binary/funs-is-binary.rmd"), seed = 10628)
 ```

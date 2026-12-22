@@ -3,7 +3,7 @@ title: "okabe_ito"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/okabe_ito/okabe_ito.rmd | stand: 228e828fa8dc7356c15de39f0427905d-6417a11b1537 -->
+<!-- quelle: exrs/posts/okabe_ito/okabe_ito.rmd | stand: 228e828fa8dc7356c15de39f0427905d-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "228e828fa8dc7356c15de39f0427905d-6417a11b1537"
+#| cache.extra: "228e828fa8dc7356c15de39f0427905d-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/okabe_ito/okabe_ito.rmd"), seed = 4745)
 ```

@@ -3,7 +3,7 @@ title: "zielart-vorhersagen-punkt-bereich-schoice"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/zielart-vorhersagen-punkt-bereich-schoice/zielart-vorhersagen-punkt-bereich-schoice.rmd | stand: 21f701448d2fa6d8c2ba40ab3b4255fb-6417a11b1537 -->
+<!-- quelle: exrs/posts/zielart-vorhersagen-punkt-bereich-schoice/zielart-vorhersagen-punkt-bereich-schoice.rmd | stand: 21f701448d2fa6d8c2ba40ab3b4255fb-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "21f701448d2fa6d8c2ba40ab3b4255fb-6417a11b1537"
+#| cache.extra: "21f701448d2fa6d8c2ba40ab3b4255fb-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/zielart-vorhersagen-punkt-bereich-schoice/zielart-vorhersagen-punkt-bereich-schoice.rmd"), seed = 85967)
 ```

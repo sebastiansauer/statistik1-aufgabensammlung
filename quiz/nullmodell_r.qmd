@@ -3,7 +3,7 @@ title: "nullmodell_r"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/nullmodell_r/nullmodell_r.rmd | stand: fd80de4d521c74afe340e234826d0b71-6417a11b1537 -->
+<!-- quelle: exrs/posts/nullmodell_r/nullmodell_r.rmd | stand: fd80de4d521c74afe340e234826d0b71-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "fd80de4d521c74afe340e234826d0b71-6417a11b1537"
+#| cache.extra: "fd80de4d521c74afe340e234826d0b71-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/nullmodell_r/nullmodell_r.rmd"), seed = 8284)
 ```

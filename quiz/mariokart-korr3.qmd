@@ -3,7 +3,7 @@ title: "mariokart-korr3"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/mariokart-korr3/mariokart-korr3.rmd | stand: 1bbaa04f116f899ea953ce889126f2a1-6417a11b1537 -->
+<!-- quelle: exrs/posts/mariokart-korr3/mariokart-korr3.rmd | stand: 1bbaa04f116f899ea953ce889126f2a1-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "1bbaa04f116f899ea953ce889126f2a1-6417a11b1537"
+#| cache.extra: "1bbaa04f116f899ea953ce889126f2a1-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/mariokart-korr3/mariokart-korr3.rmd"), seed = 11699)
 ```

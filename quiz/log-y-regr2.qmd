@@ -3,7 +3,7 @@ title: "log-y-regression2"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/log-y-regr2/log-y-regr2.rmd | stand: 063339f001a508cb3d1a886367ee7cfb-6417a11b1537 -->
+<!-- quelle: exrs/posts/log-y-regr2/log-y-regr2.rmd | stand: 063339f001a508cb3d1a886367ee7cfb-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "063339f001a508cb3d1a886367ee7cfb-6417a11b1537"
+#| cache.extra: "063339f001a508cb3d1a886367ee7cfb-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/log-y-regr2/log-y-regr2.rmd"), seed = 5917)
 ```

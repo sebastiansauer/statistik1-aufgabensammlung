@@ -3,7 +3,7 @@ title: "vorhersage-yb-berechnen-schoice"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/vorhersage-yb-berechnen-schoice/vorhersage-yb-berechnen-schoice.rmd | stand: 65de71ea2bca9a111dc639ff2ab7248a-6417a11b1537 -->
+<!-- quelle: exrs/posts/vorhersage-yb-berechnen-schoice/vorhersage-yb-berechnen-schoice.rmd | stand: 65de71ea2bca9a111dc639ff2ab7248a-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "65de71ea2bca9a111dc639ff2ab7248a-6417a11b1537"
+#| cache.extra: "65de71ea2bca9a111dc639ff2ab7248a-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/vorhersage-yb-berechnen-schoice/vorhersage-yb-berechnen-schoice.rmd"), seed = 49112)
 ```

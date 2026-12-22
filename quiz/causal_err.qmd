@@ -3,7 +3,7 @@ title: "causal_err"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/causal_err/causal_err.rmd | stand: 01810014b06b98017a4cc22c2c218e60-6417a11b1537 -->
+<!-- quelle: exrs/posts/causal_err/causal_err.rmd | stand: 01810014b06b98017a4cc22c2c218e60-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "01810014b06b98017a4cc22c2c218e60-6417a11b1537"
+#| cache.extra: "01810014b06b98017a4cc22c2c218e60-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/causal_err/causal_err.rmd"), seed = 5876)
 ```

@@ -3,7 +3,7 @@ title: "datentypen_coercion"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/datentypen_coercion/datentypen_coercion.rmd | stand: 6184f02e1de16e39ccabb86f7e524b87-6417a11b1537 -->
+<!-- quelle: exrs/posts/datentypen_coercion/datentypen_coercion.rmd | stand: 6184f02e1de16e39ccabb86f7e524b87-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "6184f02e1de16e39ccabb86f7e524b87-6417a11b1537"
+#| cache.extra: "6184f02e1de16e39ccabb86f7e524b87-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/datentypen_coercion/datentypen_coercion.rmd"), seed = 20301)
 ```

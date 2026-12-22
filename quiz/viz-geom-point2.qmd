@@ -3,7 +3,7 @@ title: "viz-geom-point2"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/viz-geom-point2/viz-geom-point2.rmd | stand: cd99cbbdcaa5b4f7037056c76e503eae-6417a11b1537 -->
+<!-- quelle: exrs/posts/viz-geom-point2/viz-geom-point2.rmd | stand: cd99cbbdcaa5b4f7037056c76e503eae-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "cd99cbbdcaa5b4f7037056c76e503eae-6417a11b1537"
+#| cache.extra: "cd99cbbdcaa5b4f7037056c76e503eae-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/viz-geom-point2/viz-geom-point2.rmd"), seed = 11454)
 ```

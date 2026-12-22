@@ -3,7 +3,7 @@ title: "rmd-02"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/rmd-02/rmd-02.rmd | stand: 2be470c407239e91141dc3dd50da318d-6417a11b1537 -->
+<!-- quelle: exrs/posts/rmd-02/rmd-02.rmd | stand: 2be470c407239e91141dc3dd50da318d-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "2be470c407239e91141dc3dd50da318d-6417a11b1537"
+#| cache.extra: "2be470c407239e91141dc3dd50da318d-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/rmd-02/rmd-02.rmd"), seed = 1352)
 ```

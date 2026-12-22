@@ -3,7 +3,7 @@ title: "Typ-Fehler-R-04"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/typ-fehler-r-04/typ-fehler-r-04.rmd | stand: 147112e5fd48777fb643495412012d1f-6417a11b1537 -->
+<!-- quelle: exrs/posts/typ-fehler-r-04/typ-fehler-r-04.rmd | stand: 147112e5fd48777fb643495412012d1f-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "147112e5fd48777fb643495412012d1f-6417a11b1537"
+#| cache.extra: "147112e5fd48777fb643495412012d1f-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/typ-fehler-r-04/typ-fehler-r-04.rmd"), seed = 9531)
 ```

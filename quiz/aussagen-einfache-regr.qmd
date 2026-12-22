@@ -3,7 +3,7 @@ title: "aussagen-einfache-regr"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/aussagen-einfache-regr/aussagen-einfache-regr.rmd | stand: 58a9fc440d76b9dbf6c1511eaad70157-6417a11b1537 -->
+<!-- quelle: exrs/posts/aussagen-einfache-regr/aussagen-einfache-regr.rmd | stand: 58a9fc440d76b9dbf6c1511eaad70157-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "58a9fc440d76b9dbf6c1511eaad70157-6417a11b1537"
+#| cache.extra: "58a9fc440d76b9dbf6c1511eaad70157-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/aussagen-einfache-regr/aussagen-einfache-regr.rmd"), seed = 24933)
 ```

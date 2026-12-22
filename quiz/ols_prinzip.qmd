@@ -3,7 +3,7 @@ title: "ols_prinzip"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/ols_prinzip/ols_prinzip.rmd | stand: 312b5b63094df3cf4da9eddd5c912935-6417a11b1537 -->
+<!-- quelle: exrs/posts/ols_prinzip/ols_prinzip.rmd | stand: 312b5b63094df3cf4da9eddd5c912935-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "312b5b63094df3cf4da9eddd5c912935-6417a11b1537"
+#| cache.extra: "312b5b63094df3cf4da9eddd5c912935-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/ols_prinzip/ols_prinzip.rmd"), seed = 7291)
 ```

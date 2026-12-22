@@ -3,7 +3,7 @@ title: "stichprobenmethoden"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/stichprobenmethoden/stichprobenmethoden.rmd | stand: 8ec85511796bc736cb276bca38c33b6e-6417a11b1537 -->
+<!-- quelle: exrs/posts/stichprobenmethoden/stichprobenmethoden.rmd | stand: 8ec85511796bc736cb276bca38c33b6e-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "8ec85511796bc736cb276bca38c33b6e-6417a11b1537"
+#| cache.extra: "8ec85511796bc736cb276bca38c33b6e-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/stichprobenmethoden/stichprobenmethoden.rmd"), seed = 20227)
 ```

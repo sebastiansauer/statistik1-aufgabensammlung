@@ -3,7 +3,7 @@ title: "filter-na3"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/filter-na3/filter-na3.rmd | stand: 100f03d76352b0e52342fb76c279e351-6417a11b1537 -->
+<!-- quelle: exrs/posts/filter-na3/filter-na3.rmd | stand: 100f03d76352b0e52342fb76c279e351-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "100f03d76352b0e52342fb76c279e351-6417a11b1537"
+#| cache.extra: "100f03d76352b0e52342fb76c279e351-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/filter-na3/filter-na3.rmd"), seed = 4867)
 ```

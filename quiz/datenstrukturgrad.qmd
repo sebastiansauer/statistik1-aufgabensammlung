@@ -3,7 +3,7 @@ title: "datenstrukturgrad"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/datenstrukturgrad/datenstrukturgrad.rmd | stand: 8161f5d2275e9a5f58a0de38677b3218-6417a11b1537 -->
+<!-- quelle: exrs/posts/datenstrukturgrad/datenstrukturgrad.rmd | stand: 8161f5d2275e9a5f58a0de38677b3218-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "8161f5d2275e9a5f58a0de38677b3218-6417a11b1537"
+#| cache.extra: "8161f5d2275e9a5f58a0de38677b3218-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/datenstrukturgrad/datenstrukturgrad.rmd"), seed = 16699)
 ```

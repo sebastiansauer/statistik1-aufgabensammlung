@@ -3,7 +3,7 @@ title: "scatterplot-art-korrelation"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/scatterplot-art-korrelation/scatterplot-art-korrelation.rmd | stand: 7168573e2c91feea2cce06b9343092ee-6417a11b1537 -->
+<!-- quelle: exrs/posts/scatterplot-art-korrelation/scatterplot-art-korrelation.rmd | stand: 7168573e2c91feea2cce06b9343092ee-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "7168573e2c91feea2cce06b9343092ee-6417a11b1537"
+#| cache.extra: "7168573e2c91feea2cce06b9343092ee-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/scatterplot-art-korrelation/scatterplot-art-korrelation.rmd"), seed = 39419)
 ```

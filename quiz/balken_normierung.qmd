@@ -3,7 +3,7 @@ title: "balken_normierung"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/balken_normierung/balken_normierung.rmd | stand: b78866602114f78185436e59951fbaf8-6417a11b1537 -->
+<!-- quelle: exrs/posts/balken_normierung/balken_normierung.rmd | stand: b78866602114f78185436e59951fbaf8-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "b78866602114f78185436e59951fbaf8-6417a11b1537"
+#| cache.extra: "b78866602114f78185436e59951fbaf8-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/balken_normierung/balken_normierung.rmd"), seed = 16527)
 ```

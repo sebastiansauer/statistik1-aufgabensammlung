@@ -3,7 +3,7 @@ title: "scatter_ellipse"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/scatter_ellipse/scatter_ellipse.rmd | stand: 0578f0bdac9ccf823e421a62e687409f-6417a11b1537 -->
+<!-- quelle: exrs/posts/scatter_ellipse/scatter_ellipse.rmd | stand: 0578f0bdac9ccf823e421a62e687409f-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "0578f0bdac9ccf823e421a62e687409f-6417a11b1537"
+#| cache.extra: "0578f0bdac9ccf823e421a62e687409f-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/scatter_ellipse/scatter_ellipse.rmd"), seed = 12830)
 ```

@@ -3,7 +3,7 @@ title: "parse_number"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/parse_number/parse_number.rmd | stand: 1e06e00fb1d4f2dab3b4b5c65ee5ea35-6417a11b1537 -->
+<!-- quelle: exrs/posts/parse_number/parse_number.rmd | stand: 1e06e00fb1d4f2dab3b4b5c65ee5ea35-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "1e06e00fb1d4f2dab3b4b5c65ee5ea35-6417a11b1537"
+#| cache.extra: "1e06e00fb1d4f2dab3b4b5c65ee5ea35-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/parse_number/parse_number.rmd"), seed = 8329)
 ```

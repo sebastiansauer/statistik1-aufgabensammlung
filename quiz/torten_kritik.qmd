@@ -3,7 +3,7 @@ title: "torten_kritik"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/torten_kritik/torten_kritik.rmd | stand: b39cac0fddcd761e22f9862974858e46-6417a11b1537 -->
+<!-- quelle: exrs/posts/torten_kritik/torten_kritik.rmd | stand: b39cac0fddcd761e22f9862974858e46-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "b39cac0fddcd761e22f9862974858e46-6417a11b1537"
+#| cache.extra: "b39cac0fddcd761e22f9862974858e46-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/torten_kritik/torten_kritik.rmd"), seed = 9833)
 ```

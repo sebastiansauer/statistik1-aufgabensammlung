@@ -3,7 +3,7 @@ title: "residuen_summe"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/residuen_summe/residuen_summe.rmd | stand: c040f584da6454efedfa684db584e59d-6417a11b1537 -->
+<!-- quelle: exrs/posts/residuen_summe/residuen_summe.rmd | stand: c040f584da6454efedfa684db584e59d-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "c040f584da6454efedfa684db584e59d-6417a11b1537"
+#| cache.extra: "c040f584da6454efedfa684db584e59d-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/residuen_summe/residuen_summe.rmd"), seed = 11301)
 ```

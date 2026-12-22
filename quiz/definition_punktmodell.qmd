@@ -3,7 +3,7 @@ title: "definition_punktmodell"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/definition_punktmodell/definition_punktmodell.rmd | stand: 0058bfa8edf4af21073f8269419b13d7-6417a11b1537 -->
+<!-- quelle: exrs/posts/definition_punktmodell/definition_punktmodell.rmd | stand: 0058bfa8edf4af21073f8269419b13d7-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "0058bfa8edf4af21073f8269419b13d7-6417a11b1537"
+#| cache.extra: "0058bfa8edf4af21073f8269419b13d7-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/definition_punktmodell/definition_punktmodell.rmd"), seed = 27285)
 ```

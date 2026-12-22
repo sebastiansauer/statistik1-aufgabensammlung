@@ -3,7 +3,7 @@ title: "summarise02"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/summarise02/summarise02.rmd | stand: 5276ea575ebd489bb8a64881ceb162f5-6417a11b1537 -->
+<!-- quelle: exrs/posts/summarise02/summarise02.rmd | stand: 5276ea575ebd489bb8a64881ceb162f5-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "5276ea575ebd489bb8a64881ceb162f5-6417a11b1537"
+#| cache.extra: "5276ea575ebd489bb8a64881ceb162f5-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/summarise02/summarise02.rmd"), seed = 5875)
 ```

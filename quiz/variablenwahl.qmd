@@ -3,7 +3,7 @@ title: "variablenwahl"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/variablenwahl/variablenwahl.rmd | stand: 4dce1de8af7bf904839bd6f115d65bf0-6417a11b1537 -->
+<!-- quelle: exrs/posts/variablenwahl/variablenwahl.rmd | stand: 4dce1de8af7bf904839bd6f115d65bf0-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "4dce1de8af7bf904839bd6f115d65bf0-6417a11b1537"
+#| cache.extra: "4dce1de8af7bf904839bd6f115d65bf0-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/variablenwahl/variablenwahl.rmd"), seed = 9610)
 ```

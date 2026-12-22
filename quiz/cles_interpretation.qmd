@@ -3,7 +3,7 @@ title: "cles_interpretation"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/cles_interpretation/cles_interpretation.rmd | stand: e8e7873752c670a62cd8d34ce67df2df-6417a11b1537 -->
+<!-- quelle: exrs/posts/cles_interpretation/cles_interpretation.rmd | stand: e8e7873752c670a62cd8d34ce67df2df-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "e8e7873752c670a62cd8d34ce67df2df-6417a11b1537"
+#| cache.extra: "e8e7873752c670a62cd8d34ce67df2df-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/cles_interpretation/cles_interpretation.rmd"), seed = 20651)
 ```

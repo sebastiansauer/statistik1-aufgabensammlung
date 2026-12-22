@@ -3,7 +3,7 @@ title: "wrangle10"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/wrangle10/wrangle10.rmd | stand: d923482dff7ce6137a209eb236de6786-6417a11b1537 -->
+<!-- quelle: exrs/posts/wrangle10/wrangle10.rmd | stand: d923482dff7ce6137a209eb236de6786-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "d923482dff7ce6137a209eb236de6786-6417a11b1537"
+#| cache.extra: "d923482dff7ce6137a209eb236de6786-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/wrangle10/wrangle10.rmd"), seed = 3772)
 ```

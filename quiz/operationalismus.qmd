@@ -3,7 +3,7 @@ title: "operationalismus"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/operationalismus/operationalismus.rmd | stand: c70d9abf298db3fb8cb97f64ee6123fd-6417a11b1537 -->
+<!-- quelle: exrs/posts/operationalismus/operationalismus.rmd | stand: c70d9abf298db3fb8cb97f64ee6123fd-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "c70d9abf298db3fb8cb97f64ee6123fd-6417a11b1537"
+#| cache.extra: "c70d9abf298db3fb8cb97f64ee6123fd-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/operationalismus/operationalismus.rmd"), seed = 14922)
 ```

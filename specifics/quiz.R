@@ -44,6 +44,15 @@ quiz_normalisieren <- function(x) {
 # ist (ein Wort oder ein einzelner R-Befehl). Alle anderen string-Aufgaben
 # (exsolution NA/leer, lange Texte) werden nicht interaktiv gerendert.
 quiz_string_max_zeichen <- 40
+# Platzhalter fuer "keine Loesung hinterlegt". Kleingeschrieben, da exams2forms
+# die Loesung bei usecase = FALSE in Kleinbuchstaben umwandelt ("NA" -> "na").
+# Auch reine Anfuehrungszeichen ('exsolution: ""') gelten als leer.
+quiz_platzhalter <- c("", "na", "nil", "null", "~")
+
+quiz_ist_platzhalter <- function(antworten) {
+  kern <- gsub("&apos;|&quot;|&#39;|[\"'[:space:]]", "", antworten)
+  is.na(antworten) | tolower(kern) %in% quiz_platzhalter
+}
 
 quiz_antworten <- function(html) {
   m <- regmatches(html, regexpr("data-answer='[^']*'", html))
@@ -54,7 +63,7 @@ quiz_antworten <- function(html) {
 
 quiz_string_geeignet <- function(antworten) {
   length(antworten) > 0 &&
-    all(!is.na(antworten) & nzchar(trimws(antworten)) & !antworten %in% c("NA", "NULL", "~") &
+    all(!quiz_ist_platzhalter(antworten) &
         !grepl("\n", antworten) &
         nchar(antworten) <= quiz_string_max_zeichen)
 }

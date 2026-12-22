@@ -3,7 +3,7 @@ title: "ims-kap-04-02"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/ims-kap-04-02/ims-kap-04-02.rmd | stand: cdd5b44ecbe3326760f3812d6654f49f-6417a11b1537 -->
+<!-- quelle: exrs/posts/ims-kap-04-02/ims-kap-04-02.rmd | stand: cdd5b44ecbe3326760f3812d6654f49f-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "cdd5b44ecbe3326760f3812d6654f49f-6417a11b1537"
+#| cache.extra: "cdd5b44ecbe3326760f3812d6654f49f-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/ims-kap-04-02/ims-kap-04-02.rmd"), seed = 5782)
 ```

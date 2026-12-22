@@ -3,7 +3,7 @@ title: "nutzen_modelle"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/nutzen_modelle/nutzen_modelle.rmd | stand: 79debd86a65bf8c58bb6381003a4ad3e-6417a11b1537 -->
+<!-- quelle: exrs/posts/nutzen_modelle/nutzen_modelle.rmd | stand: 79debd86a65bf8c58bb6381003a4ad3e-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "79debd86a65bf8c58bb6381003a4ad3e-6417a11b1537"
+#| cache.extra: "79debd86a65bf8c58bb6381003a4ad3e-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/nutzen_modelle/nutzen_modelle.rmd"), seed = 11106)
 ```

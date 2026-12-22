@@ -3,7 +3,7 @@ title: "fun1"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/fun1/index.qmd | stand: 312662445f2095b29fe6a5e8ebe11704-6417a11b1537 -->
+<!-- quelle: exrs/posts/fun1/index.qmd | stand: 312662445f2095b29fe6a5e8ebe11704-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "312662445f2095b29fe6a5e8ebe11704-6417a11b1537"
+#| cache.extra: "312662445f2095b29fe6a5e8ebe11704-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/fun1/index.qmd"), seed = 862)
 ```

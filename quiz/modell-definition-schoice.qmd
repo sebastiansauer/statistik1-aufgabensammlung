@@ -3,7 +3,7 @@ title: "modell-definition-schoice"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/modell-definition-schoice/modell-definition-schoice.rmd | stand: f4713967aed1ee6343a1e0d5c4bfd829-6417a11b1537 -->
+<!-- quelle: exrs/posts/modell-definition-schoice/modell-definition-schoice.rmd | stand: f4713967aed1ee6343a1e0d5c4bfd829-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "f4713967aed1ee6343a1e0d5c4bfd829-6417a11b1537"
+#| cache.extra: "f4713967aed1ee6343a1e0d5c4bfd829-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/modell-definition-schoice/modell-definition-schoice.rmd"), seed = 32869)
 ```

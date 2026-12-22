@@ -3,7 +3,7 @@ title: "dollar_operator"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/dollar_operator/dollar_operator.rmd | stand: 1a3a702fbd2e9ff040a32e00fa94f934-6417a11b1537 -->
+<!-- quelle: exrs/posts/dollar_operator/dollar_operator.rmd | stand: 1a3a702fbd2e9ff040a32e00fa94f934-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "1a3a702fbd2e9ff040a32e00fa94f934-6417a11b1537"
+#| cache.extra: "1a3a702fbd2e9ff040a32e00fa94f934-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/dollar_operator/dollar_operator.rmd"), seed = 13008)
 ```

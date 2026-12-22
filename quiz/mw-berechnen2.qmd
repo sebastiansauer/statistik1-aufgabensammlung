@@ -3,7 +3,7 @@ title: "mw-berechnen2"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/mw-berechnen2/mw-berechnen2.rmd | stand: e7bc1f915ea569bb12b65d76b9978e9e-6417a11b1537 -->
+<!-- quelle: exrs/posts/mw-berechnen2/mw-berechnen2.rmd | stand: e7bc1f915ea569bb12b65d76b9978e9e-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "e7bc1f915ea569bb12b65d76b9978e9e-6417a11b1537"
+#| cache.extra: "e7bc1f915ea569bb12b65d76b9978e9e-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/mw-berechnen2/mw-berechnen2.rmd"), seed = 8679)
 ```

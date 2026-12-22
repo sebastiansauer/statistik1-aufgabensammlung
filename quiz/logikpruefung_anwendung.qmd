@@ -3,7 +3,7 @@ title: "logikpruefung_anwendung"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/logikpruefung_anwendung/logikpruefung_anwendung.rmd | stand: febd74b6ae87abe8d33765a3d371cbb7-6417a11b1537 -->
+<!-- quelle: exrs/posts/logikpruefung_anwendung/logikpruefung_anwendung.rmd | stand: febd74b6ae87abe8d33765a3d371cbb7-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "febd74b6ae87abe8d33765a3d371cbb7-6417a11b1537"
+#| cache.extra: "febd74b6ae87abe8d33765a3d371cbb7-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/logikpruefung_anwendung/logikpruefung_anwendung.rmd"), seed = 29597)
 ```

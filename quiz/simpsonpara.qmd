@@ -3,7 +3,7 @@ title: "simpsonpara"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/simpsonpara/simpsonpara.rmd | stand: 809c5bff1a3b7e0fa5141bd0e5cdba26-6417a11b1537 -->
+<!-- quelle: exrs/posts/simpsonpara/simpsonpara.rmd | stand: 809c5bff1a3b7e0fa5141bd0e5cdba26-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "809c5bff1a3b7e0fa5141bd0e5cdba26-6417a11b1537"
+#| cache.extra: "809c5bff1a3b7e0fa5141bd0e5cdba26-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/simpsonpara/simpsonpara.rmd"), seed = 7087)
 ```

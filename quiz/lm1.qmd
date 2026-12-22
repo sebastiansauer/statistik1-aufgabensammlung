@@ -3,7 +3,7 @@ title: "lm1"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/lm1/lm1.rmd | stand: 6fae1e26c1b4d55d38b780600b9a72cd-6417a11b1537 -->
+<!-- quelle: exrs/posts/lm1/lm1.rmd | stand: 6fae1e26c1b4d55d38b780600b9a72cd-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "6fae1e26c1b4d55d38b780600b9a72cd-6417a11b1537"
+#| cache.extra: "6fae1e26c1b4d55d38b780600b9a72cd-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/lm1/lm1.rmd"), seed = 473)
 ```

@@ -3,7 +3,7 @@ title: "ridges-vergleichen2"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/ridges-vergleichen2/ridges-vergleichen2.rmd | stand: cf951a1f3148c61cf7414e879242f7a3-6417a11b1537 -->
+<!-- quelle: exrs/posts/ridges-vergleichen2/ridges-vergleichen2.rmd | stand: cf951a1f3148c61cf7414e879242f7a3-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "cf951a1f3148c61cf7414e879242f7a3-6417a11b1537"
+#| cache.extra: "cf951a1f3148c61cf7414e879242f7a3-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/ridges-vergleichen2/ridges-vergleichen2.rmd"), seed = 18547)
 ```

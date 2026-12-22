@@ -3,7 +3,7 @@ title: "Regression4"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/regression4/regression4.rmd | stand: eb5a54d1a2dd4967d68dc6a4d892445e-6417a11b1537 -->
+<!-- quelle: exrs/posts/regression4/regression4.rmd | stand: eb5a54d1a2dd4967d68dc6a4d892445e-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "eb5a54d1a2dd4967d68dc6a4d892445e-6417a11b1537"
+#| cache.extra: "eb5a54d1a2dd4967d68dc6a4d892445e-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/regression4/regression4.rmd"), seed = 6592)
 ```

@@ -3,7 +3,7 @@ title: "max-corr2"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/max-corr2/max-corr2.rmd | stand: a027da9b049ebbd22f8c79087f7aab25-6417a11b1537 -->
+<!-- quelle: exrs/posts/max-corr2/max-corr2.rmd | stand: a027da9b049ebbd22f8c79087f7aab25-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "a027da9b049ebbd22f8c79087f7aab25-6417a11b1537"
+#| cache.extra: "a027da9b049ebbd22f8c79087f7aab25-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/max-corr2/max-corr2.rmd"), seed = 4164)
 ```

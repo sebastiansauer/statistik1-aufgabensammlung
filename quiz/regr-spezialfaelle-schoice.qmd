@@ -3,7 +3,7 @@ title: "regr-spezialfaelle-schoice"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/regr-spezialfaelle-schoice/regr-spezialfaelle-schoice.rmd | stand: dfd3619d68c2938288f953a5379bbf58-6417a11b1537 -->
+<!-- quelle: exrs/posts/regr-spezialfaelle-schoice/regr-spezialfaelle-schoice.rmd | stand: dfd3619d68c2938288f953a5379bbf58-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "dfd3619d68c2938288f953a5379bbf58-6417a11b1537"
+#| cache.extra: "dfd3619d68c2938288f953a5379bbf58-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/regr-spezialfaelle-schoice/regr-spezialfaelle-schoice.rmd"), seed = 35376)
 ```

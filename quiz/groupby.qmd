@@ -3,7 +3,7 @@ title: "groupby"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/groupby/groupby.rmd | stand: 94d326c5f6c4e7d09cc99fb6790adf57-6417a11b1537 -->
+<!-- quelle: exrs/posts/groupby/groupby.rmd | stand: 94d326c5f6c4e7d09cc99fb6790adf57-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "94d326c5f6c4e7d09cc99fb6790adf57-6417a11b1537"
+#| cache.extra: "94d326c5f6c4e7d09cc99fb6790adf57-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/groupby/groupby.rmd"), seed = 3127)
 ```

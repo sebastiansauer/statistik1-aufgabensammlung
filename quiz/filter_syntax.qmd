@@ -3,7 +3,7 @@ title: "filter_syntax"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/filter_syntax/filter_syntax.rmd | stand: 5afa900c57facb0135166f55d0a5258d-6417a11b1537 -->
+<!-- quelle: exrs/posts/filter_syntax/filter_syntax.rmd | stand: 5afa900c57facb0135166f55d0a5258d-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "5afa900c57facb0135166f55d0a5258d-6417a11b1537"
+#| cache.extra: "5afa900c57facb0135166f55d0a5258d-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/filter_syntax/filter_syntax.rmd"), seed = 10063)
 ```

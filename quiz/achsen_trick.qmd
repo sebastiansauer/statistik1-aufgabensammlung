@@ -3,7 +3,7 @@ title: "achsen_trick"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/achsen_trick/achsen_trick.rmd | stand: 4cdced430a0431054ef843c99ed3de0a-6417a11b1537 -->
+<!-- quelle: exrs/posts/achsen_trick/achsen_trick.rmd | stand: 4cdced430a0431054ef843c99ed3de0a-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "4cdced430a0431054ef843c99ed3de0a-6417a11b1537"
+#| cache.extra: "4cdced430a0431054ef843c99ed3de0a-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/achsen_trick/achsen_trick.rmd"), seed = 8274)
 ```

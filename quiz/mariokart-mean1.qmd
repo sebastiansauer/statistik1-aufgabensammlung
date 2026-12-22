@@ -3,7 +3,7 @@ title: "mariokart-mean1"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/mariokart-mean1/mariokart-mean1.rmd | stand: 7a3aeab57a797b7aed127fa8200686c5-6417a11b1537 -->
+<!-- quelle: exrs/posts/mariokart-mean1/mariokart-mean1.rmd | stand: 7a3aeab57a797b7aed127fa8200686c5-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "7a3aeab57a797b7aed127fa8200686c5-6417a11b1537"
+#| cache.extra: "7a3aeab57a797b7aed127fa8200686c5-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/mariokart-mean1/mariokart-mean1.rmd"), seed = 11294)
 ```

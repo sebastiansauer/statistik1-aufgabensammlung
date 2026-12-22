@@ -3,7 +3,7 @@ title: "file_drawer_problem"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/file_drawer_problem/file_drawer_problem.rmd | stand: 34a5abfccdaaae41d505492a51f0896a-6417a11b1537 -->
+<!-- quelle: exrs/posts/file_drawer_problem/file_drawer_problem.rmd | stand: 34a5abfccdaaae41d505492a51f0896a-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "34a5abfccdaaae41d505492a51f0896a-6417a11b1537"
+#| cache.extra: "34a5abfccdaaae41d505492a51f0896a-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/file_drawer_problem/file_drawer_problem.rmd"), seed = 20174)
 ```

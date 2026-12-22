@@ -3,7 +3,7 @@ title: "mean_na_standard"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/mean_na_standard/mean_na_standard.rmd | stand: e1dd11eba97d7953b8726b88e5f0c7a1-6417a11b1537 -->
+<!-- quelle: exrs/posts/mean_na_standard/mean_na_standard.rmd | stand: e1dd11eba97d7953b8726b88e5f0c7a1-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "e1dd11eba97d7953b8726b88e5f0c7a1-6417a11b1537"
+#| cache.extra: "e1dd11eba97d7953b8726b88e5f0c7a1-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/mean_na_standard/mean_na_standard.rmd"), seed = 14166)
 ```

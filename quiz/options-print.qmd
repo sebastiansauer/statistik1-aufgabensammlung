@@ -3,7 +3,7 @@ title: "options-print"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/options-print/options-print.rmd | stand: cac527891eee82f21a549e8a38fcf2ec-6417a11b1537 -->
+<!-- quelle: exrs/posts/options-print/options-print.rmd | stand: cac527891eee82f21a549e8a38fcf2ec-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "cac527891eee82f21a549e8a38fcf2ec-6417a11b1537"
+#| cache.extra: "cac527891eee82f21a549e8a38fcf2ec-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/options-print/options-print.rmd"), seed = 9614)
 ```

@@ -3,7 +3,7 @@ title: "rohdaten_einlesen_skip"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/rohdaten_einlesen_skip/rohdaten_einlesen_skip.rmd | stand: af68e70b94a5ff0357d47125582e0c4a-6417a11b1537 -->
+<!-- quelle: exrs/posts/rohdaten_einlesen_skip/rohdaten_einlesen_skip.rmd | stand: af68e70b94a5ff0357d47125582e0c4a-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "af68e70b94a5ff0357d47125582e0c4a-6417a11b1537"
+#| cache.extra: "af68e70b94a5ff0357d47125582e0c4a-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/rohdaten_einlesen_skip/rohdaten_einlesen_skip.rmd"), seed = 26889)
 ```

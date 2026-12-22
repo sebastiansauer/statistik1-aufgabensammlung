@@ -3,7 +3,7 @@ title: "praxis_datenjudo"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/praxis_datenjudo/praxis_datenjudo.rmd | stand: 29b215c280198617e0aa8028273a1c26-6417a11b1537 -->
+<!-- quelle: exrs/posts/praxis_datenjudo/praxis_datenjudo.rmd | stand: 29b215c280198617e0aa8028273a1c26-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "29b215c280198617e0aa8028273a1c26-6417a11b1537"
+#| cache.extra: "29b215c280198617e0aa8028273a1c26-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/praxis_datenjudo/praxis_datenjudo.rmd"), seed = 14547)
 ```

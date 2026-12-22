@@ -3,7 +3,7 @@ title: "penguins-lm2"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/penguins-lm2/index.qmd | stand: 2919c47d97aebb3a65c1b2bfef986e78-6417a11b1537 -->
+<!-- quelle: exrs/posts/penguins-lm2/index.qmd | stand: 2919c47d97aebb3a65c1b2bfef986e78-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "2919c47d97aebb3a65c1b2bfef986e78-6417a11b1537"
+#| cache.extra: "2919c47d97aebb3a65c1b2bfef986e78-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/penguins-lm2/index.qmd"), seed = 7245)
 ```

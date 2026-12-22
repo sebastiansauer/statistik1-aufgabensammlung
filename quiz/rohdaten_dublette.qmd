@@ -3,7 +3,7 @@ title: "rohdaten_dublette"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/rohdaten_dublette/rohdaten_dublette.rmd | stand: 7ac7ac1f87138919ca46ed16517419c2-6417a11b1537 -->
+<!-- quelle: exrs/posts/rohdaten_dublette/rohdaten_dublette.rmd | stand: 7ac7ac1f87138919ca46ed16517419c2-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "7ac7ac1f87138919ca46ed16517419c2-6417a11b1537"
+#| cache.extra: "7ac7ac1f87138919ca46ed16517419c2-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/rohdaten_dublette/rohdaten_dublette.rmd"), seed = 16265)
 ```

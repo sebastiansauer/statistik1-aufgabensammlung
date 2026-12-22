@@ -3,7 +3,7 @@ title: "vis-mtcars"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/vis-mtcars/vis-mtcars.rmd | stand: 165559199b1ce710d6531f2a334647bc-6417a11b1537 -->
+<!-- quelle: exrs/posts/vis-mtcars/vis-mtcars.rmd | stand: 165559199b1ce710d6531f2a334647bc-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "165559199b1ce710d6531f2a334647bc-6417a11b1537"
+#| cache.extra: "165559199b1ce710d6531f2a334647bc-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/vis-mtcars/vis-mtcars.rmd"), seed = 5739)
 ```

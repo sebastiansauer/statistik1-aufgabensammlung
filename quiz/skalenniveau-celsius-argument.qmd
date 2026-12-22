@@ -3,7 +3,7 @@ title: "Celsius und Verhältnisskala: Gegenargument"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/skalenniveau-celsius-argument/skalenniveau-celsius-argument.rmd | stand: 36f2792c1b5c55a05361ce683bc6b793-6417a11b1537 -->
+<!-- quelle: exrs/posts/skalenniveau-celsius-argument/skalenniveau-celsius-argument.rmd | stand: 36f2792c1b5c55a05361ce683bc6b793-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "36f2792c1b5c55a05361ce683bc6b793-6417a11b1537"
+#| cache.extra: "36f2792c1b5c55a05361ce683bc6b793-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/skalenniveau-celsius-argument/skalenniveau-celsius-argument.rmd"), seed = 45055)
 ```

@@ -3,7 +3,7 @@ title: "r_vs_rstudio"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/r_vs_rstudio/r_vs_rstudio.rmd | stand: 93b97365f3bee67fd296b71dba4c18ff-6417a11b1537 -->
+<!-- quelle: exrs/posts/r_vs_rstudio/r_vs_rstudio.rmd | stand: 93b97365f3bee67fd296b71dba4c18ff-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "93b97365f3bee67fd296b71dba4c18ff-6417a11b1537"
+#| cache.extra: "93b97365f3bee67fd296b71dba4c18ff-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/r_vs_rstudio/r_vs_rstudio.rmd"), seed = 8550)
 ```

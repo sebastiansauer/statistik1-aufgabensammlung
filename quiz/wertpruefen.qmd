@@ -3,7 +3,7 @@ title: "Wertpruefen"
 ---
 
 <!-- ERZEUGT von scripts/make-quiz-chapters.R, nicht von Hand aendern. -->
-<!-- quelle: exrs/posts/wertpruefen/wertpruefen.rmd | stand: 51227b842b7922dbc439d01f19672795-6417a11b1537 -->
+<!-- quelle: exrs/posts/wertpruefen/wertpruefen.rmd | stand: 51227b842b7922dbc439d01f19672795-a8cb796e588a -->
 
 ```{r}
 #| include: false
@@ -15,6 +15,6 @@ source(file.path(root, "specifics", "quiz.R"))
 ```{r}
 #| echo: false
 #| results: asis
-#| cache.extra: "51227b842b7922dbc439d01f19672795-6417a11b1537"
+#| cache.extra: "51227b842b7922dbc439d01f19672795-a8cb796e588a"
 quiz(file.path(root, "exrs/posts/wertpruefen/wertpruefen.rmd"), seed = 7136)
 ```
